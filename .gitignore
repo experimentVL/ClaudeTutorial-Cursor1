@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Gmail OAuth tokens & credentials (keep these local — never commit)
+token.json
+credentials.json
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
